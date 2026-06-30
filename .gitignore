@@ -1,0 +1,12 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# C# build outputs
+bin/
+obj/
+.mono/
+
+# Local IDE/editor state
+.idea/
+.vs/

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://h830740xni2"]
+
+[ext_resource type="PackedScene" uid="uid://dl13nl7ts5ica" path="res://scenes/trashcan.tscn" id="2_0wfyh"]
+
+[node name="main" type="Node2D" unique_id=535846288]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=636456798]
+position = Vector2(144, -81)
+zoom = Vector2(4, 4)
+
+[node name="Trashbin" parent="." unique_id=796050492 instance=ExtResource("2_0wfyh")]
+position = Vector2(116, -53)
